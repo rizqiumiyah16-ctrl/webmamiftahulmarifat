@@ -1,0 +1,769 @@
+<!doctype html>
+<html lang="id" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PPDB MA Miftahul Ma'rifat Banjaragung 2026/2027</title>
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+        body {
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+        
+        .animate-fade-in {
+            animation: fadeIn 1s ease-out forwards;
+        }
+        
+        .elegant-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 1px solid rgba(0, 0, 0, 0.06);
+        }
+        
+        .elegant-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+            border-color: rgba(0, 0, 0, 0.12);
+        }
+        
+        .elegant-underline {
+            position: relative;
+            display: inline-block;
+        }
+        
+        .elegant-underline::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #1e293b, transparent);
+        }
+        
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #1e293b;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+        
+        .nav-link.active {
+            color: #1e293b;
+            font-weight: 600;
+        }
+        
+        .timeline-line {
+            position: relative;
+        }
+        
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            left: 19px;
+            top: 40px;
+            bottom: -20px;
+            width: 2px;
+            background: linear-gradient(180deg, #e2e8f0, #cbd5e1);
+        }
+        
+        .timeline-dot {
+            position: absolute;
+            left: 11px;
+            top: 32px;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: white;
+            border: 3px solid #1e293b;
+            z-index: 10;
+        }
+        
+        .gradient-text-elegant {
+            background: linear-gradient(135deg, #1e293b, #475569);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .hero-pattern {
+            background-image: 
+                linear-gradient(30deg, rgba(30, 41, 59, 0.02) 12%, transparent 12.5%, transparent 87%, rgba(30, 41, 59, 0.02) 87.5%, rgba(30, 41, 59, 0.02)),
+                linear-gradient(150deg, rgba(30, 41, 59, 0.02) 12%, transparent 12.5%, transparent 87%, rgba(30, 41, 59, 0.02) 87.5%, rgba(30, 41, 59, 0.02)),
+                linear-gradient(30deg, rgba(30, 41, 59, 0.02) 12%, transparent 12.5%, transparent 87%, rgba(30, 41, 59, 0.02) 87.5%, rgba(30, 41, 59, 0.02)),
+                linear-gradient(150deg, rgba(30, 41, 59, 0.02) 12%, transparent 12.5%, transparent 87%, rgba(30, 41, 59, 0.02) 87.5%, rgba(30, 41, 59, 0.02));
+            background-size: 80px 140px;
+            background-position: 0 0, 0 0, 40px 70px, 40px 70px;
+        }
+        
+        .section-divider {
+            width: 100px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #1e293b, transparent);
+            margin: 0 auto;
+        }
+    </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full">
+  <div id="app" class="w-full h-full overflow-auto bg-stone-50"><!-- Header Elegant -->
+   <header class="bg-white/95 backdrop-blur-sm shadow-sm sticky top-0 z-50 w-full border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+     <div class="flex justify-between items-center py-5">
+      <div class="flex items-center space-x-4">
+       <div class="w-14 h-14 rounded-lg overflow-hidden shadow-md"><img src="https://iili.io/fumPfQ1.md.jpg" alt="Logo MA Miftahul Ma'rifat" class="w-full h-full object-cover">
+       </div>
+       <div>
+        <h1 id="header-school-name" class="text-xl font-serif font-bold text-gray-900">MA Miftahul Ma'rifat</h1>
+        <p id="header-school-year" class="text-sm text-gray-500 font-light">PPDB 2026/2027</p>
+       </div>
+      </div><button id="mobile-menu-btn" class="md:hidden text-gray-700 p-2 hover:bg-gray-50 rounded-lg">
+       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+       </svg></button>
+     </div>
+     <nav id="main-nav" class="hidden md:flex space-x-8 pb-4"><button data-page="beranda" class="nav-btn nav-link active text-sm text-gray-600 hover:text-gray-900 py-1">Beranda</button> <button data-page="profil" class="nav-btn nav-link text-sm text-gray-600 hover:text-gray-900 py-1">Profil</button> <button data-page="ekstrakurikuler" class="nav-btn nav-link text-sm text-gray-600 hover:text-gray-900 py-1">Ekstrakurikuler</button> <button data-page="info-ppdb" class="nav-btn nav-link text-sm text-gray-600 hover:text-gray-900 py-1">Info PPDB</button> <button data-page="formulir" class="nav-btn nav-link text-sm text-gray-600 hover:text-gray-900 py-1">Formulir Online</button> <button data-page="galeri" class="nav-btn nav-link text-sm text-gray-600 hover:text-gray-900 py-1">Galeri</button>
+     </nav>
+    </div>
+   </header><!-- Mobile Menu -->
+   <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg w-full border-b border-gray-200">
+    <nav class="px-6 py-4 space-y-1"><button data-page="beranda" class="mobile-nav-btn w-full text-left px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-lg text-sm">Beranda</button> <button data-page="profil" class="mobile-nav-btn w-full text-left px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-lg text-sm">Profil</button> <button data-page="ekstrakurikuler" class="mobile-nav-btn w-full text-left px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-lg text-sm">Ekstrakurikuler</button> <button data-page="info-ppdb" class="mobile-nav-btn w-full text-left px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-lg text-sm">Info PPDB</button> <button data-page="formulir" class="mobile-nav-btn w-full text-left px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-lg text-sm">Formulir Online</button> <button data-page="galeri" class="mobile-nav-btn w-full text-left px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-lg text-sm">Galeri</button>
+    </nav>
+   </div><!-- Main Content -->
+   <main class="w-full"><!-- Beranda -->
+    <div id="page-beranda" class="page-content"><!-- Hero Section Elegant -->
+     <section class="relative bg-gradient-to-br from-slate-800 via-slate-700 to-slate-900 text-white py-32 w-full hero-pattern">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center relative z-10">
+       <div class="inline-block mb-6 animate-fade-in"><span class="inline-flex items-center px-5 py-2 bg-white/10 backdrop-blur-sm rounded-full text-xs font-medium border border-white/20 tracking-wider"> <span class="w-2 h-2 bg-green-400 rounded-full mr-2"></span> PENDAFTARAN DIBUKA </span>
+       </div>
+       <h2 class="text-5xl md:text-6xl font-serif font-bold mb-6 leading-tight animate-fade-in-up">MA Miftahul Ma'rifat<br><span class="text-gray-300 text-3xl md:text-4xl font-light">Banjaragung</span></h2>
+       <p id="hero-school-year" class="text-xl md:text-2xl mb-10 text-gray-300 font-light animate-fade-in">Tahun Ajaran 2026/2027</p><a id="daftar-btn-hero" href="https://forms.gle/Ri6s3rqtgNjS6CP4A" target="_blank" rel="noopener noreferrer" class="inline-block bg-white text-slate-900 px-10 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-all shadow-xl text-base tracking-wide"> DAFTAR SEKARANG </a>
+      </div>
+     </section><!-- Sambutan Kepala Sekolah -->
+     <section class="py-24 bg-white w-full">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+       <div class="flex flex-col md:flex-row items-center gap-16">
+        <div class="w-full md:w-1/3">
+         <div class="relative">
+          <div class="absolute inset-0 bg-gradient-to-br from-slate-200 to-gray-300 rounded-2xl transform rotate-3"></div>
+          <div class="relative bg-white rounded-2xl p-6 shadow-xl">
+           <div class="w-full aspect-[3/4] rounded-xl overflow-hidden mb-5 shadow-lg"><img src="https://iili.io/fA8GvSt.md.jpg" alt="Foto Kepala Sekolah" class="w-full h-full object-cover" onerror="this.src=''; this.alt='Foto tidak tersedia'; this.style.display='none'; this.parentElement.innerHTML='<div class=\'w-full h-full bg-gradient-to-br from-slate-700 to-slate-900 flex items-center justify-center\'><svg class=\'w-20 h-20 text-white\' fill=\'currentColor\' viewBox=\'0 0 20 20\'><path d=\'M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z\'/></svg></div>';">
+           </div>
+           <h4 id="principal-name-display" class="text-xl font-serif font-bold text-gray-900 mb-1 text-center">M. Aiwan Handoko, S.Sos</h4>
+           <p class="text-gray-600 text-sm text-center font-light">Kepala Sekolah</p>
+          </div>
+         </div>
+        </div>
+        <div class="w-full md:w-2/3">
+         <h3 class="text-4xl font-serif font-bold text-gray-900 mb-4 elegant-underline">Sambutan Kepala Sekolah</h3>
+         <div class="section-divider mb-8"></div>
+         <p class="text-gray-700 leading-relaxed mb-4 text-base"><em class="text-gray-600">Assalamu'alaikum Wr. Wb.</em></p>
+         <p class="text-gray-700 leading-relaxed mb-4">Selamat datang di website Penerimaan Peserta Didik Baru (PPDB) MA Miftahul Ma'rifat Banjaragung Tahun Ajaran 2026/2027. Kami mengundang putra-putri terbaik untuk bergabung dengan keluarga besar MA Miftahul Ma'rifat Banjaragung.</p>
+         <p class="text-gray-700 leading-relaxed mb-4">MA Miftahul Ma'rifat Banjaragung berkomitmen untuk mencetak generasi unggul yang berprestasi, berkarakter Islami, dan peduli lingkungan. Melalui program pendidikan yang komprehensif, kami mempersiapkan siswa-siswi untuk menghadapi tantangan masa depan dengan bekal ilmu pengetahuan, keterampilan, dan akhlak mulia.</p>
+         <p class="text-gray-700 leading-relaxed"><em class="text-gray-600">Wassalamu'alaikum Wr. Wb.</em></p>
+        </div>
+       </div>
+      </div>
+     </section><!-- Info Cepat -->
+     <section class="py-24 bg-stone-50 w-full">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+       <h3 class="text-4xl font-serif font-bold text-center text-gray-900 mb-4 elegant-underline">Informasi Penting</h3>
+       <div class="section-divider mb-16"></div>
+       <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="elegant-card bg-white rounded-xl shadow-sm p-8 text-center">
+         <div class="w-16 h-16 bg-slate-900 rounded-lg flex items-center justify-center mx-auto mb-5">
+          <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+          </svg>
+         </div>
+         <h4 class="text-lg font-serif font-bold text-gray-900 mb-3">Pendaftaran Dibuka</h4>
+         <p class="text-gray-600 font-medium">10 Juni - 5 Juli 2026</p>
+        </div>
+        <div class="elegant-card bg-white rounded-xl shadow-sm p-8 text-center">
+         <div class="w-16 h-16 bg-slate-900 rounded-lg flex items-center justify-center mx-auto mb-5">
+          <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+         </div>
+         <h4 class="text-lg font-serif font-bold text-gray-900 mb-3">Pengumuman Hasil</h4>
+         <p class="text-gray-600 font-medium">12 Juli 2026</p>
+        </div>
+        <div class="elegant-card bg-white rounded-xl shadow-sm p-8 text-center">
+         <div class="w-16 h-16 bg-slate-900 rounded-lg flex items-center justify-center mx-auto mb-5">
+          <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+          </svg>
+         </div>
+         <h4 class="text-lg font-serif font-bold text-gray-900 mb-3">Tahun Ajaran Baru</h4>
+         <p class="text-gray-600 font-medium">28 Juli 2026</p>
+        </div>
+       </div>
+      </div>
+     </section>
+    </div><!-- Profil -->
+    <div id="page-profil" class="page-content hidden">
+     <section class="py-24 w-full bg-white">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+       <h2 class="text-5xl font-serif font-bold text-center text-gray-900 mb-4 elegant-underline">Profil Sekolah</h2>
+       <div class="section-divider mb-16"></div><!-- Identitas Sekolah -->
+       <div class="elegant-card bg-stone-50 rounded-2xl shadow-sm p-10 mb-10">
+        <h3 class="text-3xl font-serif font-bold text-gray-900 mb-8">Identitas Sekolah</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+         <div class="flex justify-between items-center p-5 bg-white rounded-lg"><span class="font-medium text-gray-600">Nama Sekolah</span> <span id="profile-school-name" class="text-gray-900 font-semibold">MA Miftahul Ma'rifat</span>
+         </div>
+         <div class="flex justify-between items-center p-5 bg-white rounded-lg"><span class="font-medium text-gray-600">NPSN</span> <span class="text-gray-900 font-semibold">70049898</span>
+         </div>
+         <div class="flex justify-between items-center p-5 bg-white rounded-lg"><span class="font-medium text-gray-600">Alamat</span> <span class="text-gray-900 font-semibold">Sidomulyo Rt 05 Rw 04</span>
+         </div>
+         <div class="flex justify-between items-center p-5 bg-white rounded-lg"><span class="font-medium text-gray-600">Telepon</span> <span id="profile-phone" class="text-gray-900 font-semibold">085729772802</span>
+         </div>
+         <div class="flex justify-between items-center p-5 bg-white rounded-lg"><span class="font-medium text-gray-600">Email</span> <span id="profile-email" class="text-gray-900 font-semibold">mamiftahulmarifat@gmail.com</span>
+         </div>
+         <div class="flex justify-between items-center p-5 bg-white rounded-lg"><span class="font-medium text-gray-600">Kepala Sekolah</span> <span id="profile-principal" class="text-gray-900 font-semibold">M. Aiwan Handoko, S.Sos</span>
+         </div>
+        </div>
+       </div><!-- Sejarah -->
+       <div class="elegant-card bg-stone-50 rounded-2xl shadow-sm p-10 mb-10">
+        <h3 class="text-3xl font-serif font-bold text-gray-900 mb-6">Sejarah Singkat</h3>
+        <p class="text-gray-700 leading-relaxed text-base">MA Miftahul Ma'rifat Banjaragung merupakan salah satu satuan lembaga Pendidikan berbasis pesantren di bawah naungan Yayasan Islam Miftahul Ma'rifat Banjaragung. Tepatnya terletak di Jl. KH. Yusuf Sidomulyo RT 05 RW 04 Banjaragung Bangsri Jepara.</p>
+       </div><!-- Visi Misi -->
+       <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="elegant-card bg-gradient-to-br from-slate-800 to-slate-900 rounded-2xl shadow-lg p-10 text-white">
+         <h3 class="text-3xl font-serif font-bold mb-6">Visi</h3>
+         <p class="text-xl leading-relaxed text-gray-100">"Berakhlak Mulia, Terampil, Qur'ani, dan Unggul dalam Prestasi."</p>
+        </div>
+        <div class="elegant-card bg-stone-50 rounded-2xl shadow-sm p-10">
+         <h3 class="text-3xl font-serif font-bold text-gray-900 mb-6">Misi</h3>
+         <ol class="list-decimal list-inside space-y-3 text-gray-700">
+          <li>Menumbuh kembangkan nilai-nilai Akhlakul Karimah</li>
+          <li>Melaksanakan Salam, Senyum, dan Sapa</li>
+          <li>Membekali peserta didik dengan keterampilan yang berbasis keunggulan lokal</li>
+         </ol>
+        </div>
+       </div>
+      </div>
+     </section>
+    </div><!-- Ekstrakurikuler -->
+    <div id="page-ekstrakurikuler" class="page-content hidden">
+     <section class="py-24 w-full bg-white">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+       <h2 class="text-5xl font-serif font-bold text-center text-gray-900 mb-4 elegant-underline">Ekstrakurikuler</h2>
+       <div class="section-divider mb-6"></div>
+       <p class="text-center text-gray-600 mb-16 max-w-2xl mx-auto">Kembangkan bakat dan minat melalui berbagai kegiatan ekstrakurikuler yang kami sediakan</p>
+       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"><!-- Pramuka -->
+        <div class="elegant-card bg-white rounded-xl shadow-sm overflow-hidden">
+         <div class="h-48 overflow-hidden bg-gray-100"><img src="https://iili.io/fA8Fi67.md.jpg" alt="Kegiatan Pramuka" class="w-full h-full object-cover" onerror="this.src=''; this.alt='Foto tidak tersedia'; this.parentElement.innerHTML='<div class=\'h-48 bg-gradient-to-br from-green-600 to-green-700 flex items-center justify-center\'><svg class=\'w-20 h-20 text-white opacity-50\' fill=\'currentColor\' viewBox=\'0 0 20 20\'><path fill-rule=\'evenodd\' d=\'M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z\' clip-rule=\'evenodd\'/></svg></div>';">
+         </div>
+         <div class="p-6">
+          <h3 class="text-xl font-serif font-bold text-gray-900 mb-3">Pramuka</h3>
+          <p class="text-gray-600 leading-relaxed text-sm">Membentuk karakter kepemimpinan, kemandirian, dan jiwa petualang.</p>
+         </div>
+        </div><!-- Volly -->
+        <div class="elegant-card bg-white rounded-xl shadow-sm overflow-hidden">
+         <div class="h-48 overflow-hidden bg-gray-100"><img src="https://iili.io/fA8K1PS.md.jpg" alt="Kegiatan Volly" class="w-full h-full object-cover" onerror="this.src=''; this.alt='Foto tidak tersedia'; this.parentElement.innerHTML='<div class=\'h-48 bg-gradient-to-br from-orange-500 to-red-600 flex items-center justify-center\'><svg class=\'w-20 h-20 text-white opacity-50\' fill=\'currentColor\' viewBox=\'0 0 20 20\'><path fill-rule=\'evenodd\' d=\'M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z\' clip-rule=\'evenodd\'/></svg></div>';">
+         </div>
+         <div class="p-6">
+          <h3 class="text-xl font-serif font-bold text-gray-900 mb-3">Volly</h3>
+          <p class="text-gray-600 leading-relaxed text-sm">Melatih kerjasama tim, kebugaran fisik, dan sportivitas.</p>
+         </div>
+        </div><!-- Catur -->
+        <div class="elegant-card bg-white rounded-xl shadow-sm overflow-hidden">
+         <div class="h-48 overflow-hidden bg-gray-100"><img src="https://iili.io/fA8fSLl.md.jpg" alt="Kegiatan Catur" class="w-full h-full object-cover" onerror="this.src=''; this.alt='Foto tidak tersedia'; this.parentElement.innerHTML='<div class=\'h-48 bg-gradient-to-br from-indigo-600 to-purple-700 flex items-center justify-center\'><svg class=\'w-20 h-20 text-white opacity-50\' fill=\'currentColor\' viewBox=\'0 0 20 20\'><path d=\'M3 12v3c0 1.657 3.134 3 7 3s7-1.343 7-3v-3c0 1.657-3.134 3-7 3s-7-1.343-7-3z\'/><path d=\'M3 7v3c0 1.657 3.134 3 7 3s7-1.343 7-3V7c0 1.657-3.134 3-7 3S3 8.657 3 7z\'/><path d=\'M17 5c0 1.657-3.134 3-7 3S3 6.657 3 5s3.134-3 7-3 7 1.343 7 3z\'/></svg></div>';">
+         </div>
+         <div class="p-6">
+          <h3 class="text-xl font-serif font-bold text-gray-900 mb-3">Catur</h3>
+          <p class="text-gray-600 leading-relaxed text-sm">Mengasah kemampuan berpikir logis, analitis, dan strategis.</p>
+         </div>
+        </div><!-- Tata Boga -->
+        <div class="elegant-card bg-white rounded-xl shadow-sm overflow-hidden">
+         <div class="h-48 overflow-hidden bg-gray-100"><img src="https://iili.io/fA8FdkG.md.jpg" alt="Kegiatan Tata Boga" class="w-full h-full object-cover" onerror="this.src=''; this.alt='Foto tidak tersedia'; this.parentElement.innerHTML='<div class=\'h-48 bg-gradient-to-br from-pink-500 to-rose-600 flex items-center justify-center\'><svg class=\'w-20 h-20 text-white opacity-50\' fill=\'currentColor\' viewBox=\'0 0 20 20\'><path d=\'M9 2a1 1 0 000 2h2a1 1 0 100-2H9z\'/><path fill-rule=\'evenodd\' d=\'M4 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v11a2 2 0 01-2 2H6a2 2 0 01-2-2V5zm9.707 5.707a1 1 0 00-1.414-1.414L9 12.586l-1.293-1.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z\' clip-rule=\'evenodd\'/></svg></div>';">
+         </div>
+         <div class="p-6">
+          <h3 class="text-xl font-serif font-bold text-gray-900 mb-3">Tata Boga</h3>
+          <p class="text-gray-600 leading-relaxed text-sm">Mengembangkan keterampilan memasak dan kreativitas kuliner.</p>
+         </div>
+        </div>
+       </div><!-- Manfaat -->
+       <div class="mt-16 elegant-card bg-stone-50 rounded-2xl shadow-sm p-10">
+        <h3 class="text-2xl font-serif font-bold text-gray-900 mb-8 text-center">Manfaat Mengikuti Ekstrakurikuler</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+         <div class="flex items-start">
+          <div class="w-10 h-10 bg-slate-900 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+           <svg class="w-5 h-5 text-white" fill="currentColor" viewbox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+           </svg>
+          </div>
+          <div>
+           <h4 class="font-semibold text-gray-900 mb-2">Mengembangkan Bakat</h4>
+           <p class="text-gray-600 text-sm">Eksplorasi dan asah potensi sesuai passion.</p>
+          </div>
+         </div>
+         <div class="flex items-start">
+          <div class="w-10 h-10 bg-slate-900 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+           <svg class="w-5 h-5 text-white" fill="currentColor" viewbox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+           </svg>
+          </div>
+          <div>
+           <h4 class="font-semibold text-gray-900 mb-2">Kerjasama Tim</h4>
+           <p class="text-gray-600 text-sm">Belajar bekerja sama dengan teman sebaya.</p>
+          </div>
+         </div>
+         <div class="flex items-start">
+          <div class="w-10 h-10 bg-slate-900 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+           <svg class="w-5 h-5 text-white" fill="currentColor" viewbox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+           </svg>
+          </div>
+          <div>
+           <h4 class="font-semibold text-gray-900 mb-2">Nilai Prestasi</h4>
+           <p class="text-gray-600 text-sm">Prestasi sebagai nilai tambah akademik.</p>
+          </div>
+         </div>
+         <div class="flex items-start">
+          <div class="w-10 h-10 bg-slate-900 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+           <svg class="w-5 h-5 text-white" fill="currentColor" viewbox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+           </svg>
+          </div>
+          <div>
+           <h4 class="font-semibold text-gray-900 mb-2">Karakter Positif</h4>
+           <p class="text-gray-600 text-sm">Melatih disiplin dan tanggung jawab.</p>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </section>
+    </div><!-- Info PPDB -->
+    <div id="page-info-ppdb" class="page-content hidden">
+     <section class="py-24 w-full bg-white">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+       <h2 class="text-5xl font-serif font-bold text-center text-gray-900 mb-4 elegant-underline">Informasi PPDB</h2>
+       <div class="section-divider mb-16"></div><!-- Syarat Pendaftaran -->
+       <div class="elegant-card bg-stone-50 rounded-2xl shadow-sm p-10 mb-10">
+        <h3 class="text-3xl font-serif font-bold text-gray-900 mb-8">Syarat Pendaftaran</h3>
+        <ol class="list-decimal list-inside space-y-4 text-gray-700">
+         <li>Telah lulus MTs/sederajat pada tahun pelajaran 2025/2026.</li>
+         <li>Mengisi formulir pendaftaran online melalui Google Form.</li>
+         <li>Menyerahkan berkas dokumen dalam bentuk scan atau unggahan PDF: 
+          <ul class="list-disc list-inside ml-6 mt-3 space-y-2 text-sm">
+           <li>Fotokopi Akta Kelahiran (1 lembar)</li>
+           <li>Fotokopi Kartu Keluarga (1 lembar)</li>
+           <li>Pas foto ukuran 3x4 (2 lembar)</li>
+           <li>Surat keterangan lulus dari Sekolah sebelumnya</li>
+           <li>Fotokopi KIP/KKS/PKH (jika ada)</li>
+          </ul></li>
+        </ol>
+       </div><!-- Jalur Pendaftaran -->
+       <div class="elegant-card bg-stone-50 rounded-2xl shadow-sm p-10 mb-10">
+        <h3 class="text-3xl font-serif font-bold text-gray-900 mb-8">Jalur Pendaftaran</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+         <div class="elegant-card bg-white rounded-xl p-8 text-center border-2 border-transparent hover:border-slate-900">
+          <div class="w-16 h-16 bg-slate-900 rounded-lg flex items-center justify-center mx-auto mb-5">
+           <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+           </svg>
+          </div>
+          <h4 class="text-lg font-serif font-bold text-gray-900">Jalur Umum</h4>
+         </div>
+         <div class="elegant-card bg-white rounded-xl p-8 text-center border-2 border-transparent hover:border-slate-900">
+          <div class="w-16 h-16 bg-slate-900 rounded-lg flex items-center justify-center mx-auto mb-5">
+           <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+           </svg>
+          </div>
+          <h4 class="text-lg font-serif font-bold text-gray-900">Jalur Prestasi</h4>
+          <p class="text-xs text-gray-600 mt-2">Akademik &amp; Non-Akademik</p>
+         </div>
+         <div class="elegant-card bg-white rounded-xl p-8 text-center border-2 border-transparent hover:border-slate-900">
+          <div class="w-16 h-16 bg-slate-900 rounded-lg flex items-center justify-center mx-auto mb-5">
+           <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+           </svg>
+          </div>
+          <h4 class="text-lg font-serif font-bold text-gray-900">Jalur Afirmasi</h4>
+          <p class="text-xs text-gray-600 mt-2">KIP/KKS/PKH</p>
+         </div>
+        </div>
+       </div><!-- Jadwal Pendaftaran -->
+       <div class="elegant-card bg-stone-50 rounded-2xl shadow-sm p-10">
+        <h3 class="text-3xl font-serif font-bold text-gray-900 mb-8">Jadwal Pendaftaran</h3>
+        <div class="space-y-6">
+         <div class="relative pl-12 timeline-line">
+          <div class="timeline-dot"></div>
+          <div class="bg-white p-6 rounded-xl shadow-sm">
+           <h4 class="font-bold text-gray-900 mb-2">10 Juni - 5 Juli 2026</h4>
+           <p class="text-gray-600 text-sm">Pendaftaran online dibuka melalui website resmi.</p>
+          </div>
+         </div>
+         <div class="relative pl-12 timeline-line">
+          <div class="timeline-dot"></div>
+          <div class="bg-white p-6 rounded-xl shadow-sm">
+           <h4 class="font-bold text-gray-900 mb-2">6 Juli 2026</h4>
+           <p class="text-gray-600 text-sm">Proses verifikasi berkas pendaftaran oleh panitia.</p>
+          </div>
+         </div>
+         <div class="relative pl-12 timeline-line">
+          <div class="timeline-dot"></div>
+          <div class="bg-white p-6 rounded-xl shadow-sm">
+           <h4 class="font-bold text-gray-900 mb-2">8 - 10 Juli 2026</h4>
+           <p class="text-gray-600 text-sm">Pelaksanaan tes seleksi dan wawancara calon peserta didik.</p>
+          </div>
+         </div>
+         <div class="relative pl-12 timeline-line">
+          <div class="timeline-dot"></div>
+          <div class="bg-white p-6 rounded-xl shadow-sm">
+           <h4 class="font-bold text-gray-900 mb-2">12 Juli 2026</h4>
+           <p class="text-gray-600 text-sm">Pengumuman hasil seleksi diumumkan secara online.</p>
+          </div>
+         </div>
+         <div class="relative pl-12 timeline-line">
+          <div class="timeline-dot"></div>
+          <div class="bg-white p-6 rounded-xl shadow-sm">
+           <h4 class="font-bold text-gray-900 mb-2">15 - 18 Juli 2026</h4>
+           <p class="text-gray-600 text-sm">Daftar ulang dan pembayaran administrasi bagi peserta yang diterima.</p>
+          </div>
+         </div>
+         <div class="relative pl-12 timeline-line">
+          <div class="timeline-dot"></div>
+          <div class="bg-white p-6 rounded-xl shadow-sm">
+           <h4 class="font-bold text-gray-900 mb-2">22 - 24 Juli 2026</h4>
+           <p class="text-gray-600 text-sm">Kegiatan Masa Pengenalan Lingkungan Sekolah (MPLS).</p>
+          </div>
+         </div>
+         <div class="relative pl-12">
+          <div class="timeline-dot"></div>
+          <div class="bg-white p-6 rounded-xl shadow-sm">
+           <h4 class="font-bold text-gray-900 mb-2">28 Juli 2026</h4>
+           <p class="text-gray-600 text-sm">Hari pertama masuk sekolah dan awal tahun ajaran baru 2026/2027.</p>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </section>
+    </div><!-- Formulir -->
+    <div id="page-formulir" class="page-content hidden">
+     <section class="py-24 w-full bg-stone-50">
+      <div class="max-w-4xl mx-auto px-6 lg:px-8">
+       <div class="text-center mb-12">
+        <h2 class="text-5xl font-serif font-bold text-gray-900 mb-4 elegant-underline">Formulir Pendaftaran Online</h2>
+        <div class="section-divider mb-6"></div>
+        <p class="text-gray-600">Klik tombol di bawah untuk mengisi formulir pendaftaran</p>
+       </div>
+       <div class="elegant-card bg-white rounded-2xl shadow-lg p-12 text-center">
+        <div class="w-24 h-24 bg-slate-900 rounded-xl flex items-center justify-center mx-auto mb-8 shadow-lg">
+         <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+         </svg>
+        </div>
+        <h3 class="text-3xl font-serif font-bold text-gray-900 mb-4">Isi Formulir Pendaftaran</h3>
+        <p class="text-gray-600 mb-8">Formulir pendaftaran akan dibuka di tab baru menggunakan Google Forms. Pastikan Anda telah menyiapkan dokumen yang diperlukan.</p><a id="daftar-btn-form" href="https://forms.gle/Ri6s3rqtgNjS6CP4A" target="_blank" rel="noopener noreferrer" class="inline-block bg-slate-900 text-white px-10 py-4 rounded-lg font-semibold hover:bg-slate-800 transition-all shadow-lg"> BUKA FORMULIR PENDAFTARAN </a>
+        <div class="mt-10 p-6 bg-stone-50 rounded-xl">
+         <h4 class="font-bold text-gray-900 mb-4">Informasi Penting</h4>
+         <ul class="text-left space-y-3 text-gray-700 text-sm">
+          <li class="flex items-start">
+           <svg class="w-5 h-5 text-slate-900 mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewbox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+           </svg> Isi semua data dengan lengkap dan benar</li>
+          <li class="flex items-start">
+           <svg class="w-5 h-5 text-slate-900 mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewbox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+           </svg> Siapkan dokumen dalam format digital (scan/foto)</li>
+          <li class="flex items-start">
+           <svg class="w-5 h-5 text-slate-900 mr-2 mt-0.5 flex-shrink-0" fill="currentColor" viewbox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+           </svg> Pastikan koneksi internet stabil</li>
+         </ul>
+        </div>
+       </div>
+      </div>
+     </section>
+    </div><!-- Galeri -->
+    <div id="page-galeri" class="page-content hidden">
+     <section class="py-24 w-full bg-white">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+       <h2 class="text-5xl font-serif font-bold text-center text-gray-900 mb-4 elegant-underline">Galeri Sekolah</h2>
+       <div class="section-divider mb-16"></div>
+       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"><!-- Perpustakaan -->
+        <div class="elegant-card bg-white shadow-sm rounded-xl overflow-hidden">
+         <div class="h-64 overflow-hidden bg-gray-100"><img src="https://iili.io/fumtpt4.jpg" alt="Perpustakaan Sekolah" class="w-full h-full object-cover" onerror="this.src=''; this.alt='Foto tidak tersedia'; this.parentElement.innerHTML='<div class=\'h-64 bg-gradient-to-br from-slate-700 to-slate-900 flex items-center justify-center\'><svg class=\'w-20 h-20 text-white opacity-50\' fill=\'currentColor\' viewBox=\'0 0 20 20\'><path d=\'M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z\'/></svg></div>';">
+         </div>
+         <div class="p-6">
+          <h3 class="text-lg font-serif font-bold text-gray-900 mb-2">Perpustakaan Sekolah</h3>
+          <p class="text-gray-600 text-sm">Fasilitas perpustakaan dengan koleksi buku yang beragam</p>
+         </div>
+        </div><!-- Lab Komputer -->
+        <div class="elegant-card bg-white shadow-sm rounded-xl overflow-hidden">
+         <div class="h-64 overflow-hidden bg-gray-100"><img src="https://iili.io/fumDwbf.md.jpg" alt="Laboratorium Komputer" class="w-full h-full object-cover" onerror="this.src=''; this.alt='Foto tidak tersedia'; this.parentElement.innerHTML='<div class=\'h-64 bg-gradient-to-br from-blue-600 to-blue-800 flex items-center justify-center\'><svg class=\'w-20 h-20 text-white opacity-50\' fill=\'currentColor\' viewBox=\'0 0 20 20\'><path fill-rule=\'evenodd\' d=\'M3 5a2 2 0 012-2h10a2 2 0 012 2v8a2 2 0 01-2 2h-2.22l.123.489.804.804A1 1 0 0113 18H7a1 1 0 01-.707-1.707l.804-.804L7.22 15H5a2 2 0 01-2-2V5zm5.771 7H5V5h10v7H8.771z\' clip-rule=\'evenodd\'/></svg></div>';">
+         </div>
+         <div class="p-6">
+          <h3 class="text-lg font-serif font-bold text-gray-900 mb-2">Laboratorium Komputer</h3>
+          <p class="text-gray-600 text-sm">Lab komputer modern untuk pembelajaran teknologi</p>
+         </div>
+        </div><!-- Gedung Sekolah -->
+        <div class="elegant-card bg-white shadow-sm rounded-xl overflow-hidden">
+         <div class="h-64 overflow-hidden bg-gray-100"><img src="https://iili.io/fumLH2s.md.jpg" alt="Gedung Sekolah" class="w-full h-full object-cover" onerror="this.src=''; this.alt='Foto tidak tersedia'; this.parentElement.innerHTML='<div class=\'h-64 bg-gradient-to-br from-amber-500 to-orange-600 flex items-center justify-center\'><svg class=\'w-20 h-20 text-white opacity-50\' fill=\'currentColor\' viewBox=\'0 0 20 20\'><path d=\'M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z\'/></svg></div>';">
+         </div>
+         <div class="p-6">
+          <h3 class="text-lg font-serif font-bold text-gray-900 mb-2">Gedung Sekolah</h3>
+          <p class="text-gray-600 text-sm">Bangunan sekolah yang nyaman dan kondusif</p>
+         </div>
+        </div><!-- Kegiatan Belajar -->
+        <div class="elegant-card bg-white shadow-sm rounded-xl overflow-hidden">
+         <div class="h-64 overflow-hidden bg-gray-100"><img src="https://iili.io/fumQrJa.md.jpg" alt="Kegiatan Belajar" class="w-full h-full object-cover" onerror="this.src=''; this.alt='Foto tidak tersedia'; this.parentElement.innerHTML='<div class=\'h-64 bg-gradient-to-br from-purple-600 to-indigo-700 flex items-center justify-center\'><svg class=\'w-20 h-20 text-white opacity-50\' fill=\'currentColor\' viewBox=\'0 0 20 20\'><path d=\'M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z\'/></svg></div>';">
+         </div>
+         <div class="p-6">
+          <h3 class="text-lg font-serif font-bold text-gray-900 mb-2">Kegiatan Belajar</h3>
+          <p class="text-gray-600 text-sm">Suasana pembelajaran yang aktif dan menyenangkan</p>
+         </div>
+        </div><!-- Lapangan Olahraga -->
+        <div class="elegant-card bg-white shadow-sm rounded-xl overflow-hidden">
+         <div class="h-64 overflow-hidden bg-gray-100"><img src="https://iili.io/fumZX1t.md.jpg" alt="Lapangan Olahraga" class="w-full h-full object-cover" onerror="this.src=''; this.alt='Foto tidak tersedia'; this.parentElement.innerHTML='<div class=\'h-64 bg-gradient-to-br from-red-600 to-rose-700 flex items-center justify-center\'><svg class=\'w-20 h-20 text-white opacity-50\' fill=\'currentColor\' viewBox=\'0 0 20 20\'><path fill-rule=\'evenodd\' d=\'M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z\' clip-rule=\'evenodd\'/></svg></div>';">
+         </div>
+         <div class="p-6">
+          <h3 class="text-lg font-serif font-bold text-gray-900 mb-2">Lapangan Olahraga</h3>
+          <p class="text-gray-600 text-sm">Fasilitas olahraga untuk mengembangkan bakat siswa</p>
+         </div>
+        </div><!-- Masjid -->
+        <div class="elegant-card bg-white shadow-sm rounded-xl overflow-hidden">
+         <div class="h-64 overflow-hidden bg-gray-100"><img src="https://iili.io/fup53H7.md.jpg" alt="Masjid Sekolah" class="w-full h-full object-cover" onerror="this.src=''; this.alt='Foto tidak tersedia'; this.parentElement.innerHTML='<div class=\'h-64 bg-gradient-to-br from-teal-600 to-cyan-700 flex items-center justify-center\'><svg class=\'w-20 h-20 text-white opacity-50\' fill=\'currentColor\' viewBox=\'0 0 20 20\'><path fill-rule=\'evenodd\' d=\'M3 6a3 3 0 013-3h10a1 1 0 01.8 1.6L14.25 8l2.55 3.4A1 1 0 0116 13H6a1 1 0 00-1 1v3a1 1 0 11-2 0V6z\' clip-rule=\'evenodd\'/></svg></div>';">
+         </div>
+         <div class="p-6">
+          <h3 class="text-lg font-serif font-bold text-gray-900 mb-2">Masjid Sekolah</h3>
+          <p class="text-gray-600 text-sm">Tempat ibadah untuk membina spiritualitas siswa</p>
+         </div>
+        </div>
+       </div>
+      </div>
+     </section>
+    </div>
+   </main><!-- Footer -->
+   <footer class="bg-slate-900 text-white py-16 w-full">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+      <div>
+       <div class="flex items-center space-x-3 mb-6">
+        <div class="w-12 h-12 rounded-lg overflow-hidden shadow-lg"><img src="https://iili.io/fumPfQ1.md.jpg" alt="Logo MA Miftahul Ma'rifat" class="w-full h-full object-cover">
+        </div>
+        <h3 class="text-xl font-serif font-bold">MA Miftahul Ma'rifat</h3>
+       </div>
+       <p class="text-gray-400 leading-relaxed text-sm">Membentuk generasi berakhlak mulia, terampil, Qur'ani, dan unggul dalam prestasi.</p>
+      </div>
+      <div>
+       <h3 class="text-lg font-serif font-bold mb-6">Kontak</h3>
+       <ul class="space-y-3 text-gray-400 text-sm">
+        <li class="flex items-start"><span class="mr-2">📍</span> <span>Sidomulyo Rt 05 Rw 04 Banjaragung</span></li>
+        <li id="footer-phone" class="flex items-start"><span class="mr-2">📞</span> <span>085729772802</span></li>
+        <li id="footer-email" class="flex items-start"><span class="mr-2">✉️</span> <span>mamiftahulmarifat@gmail.com</span></li>
+       </ul>
+      </div>
+      <div>
+       <h3 class="text-lg font-serif font-bold mb-6">Jam Operasional</h3>
+       <ul class="space-y-3 text-gray-400 text-sm">
+        <li>Senin - Jumat: 07.00 - 15.00</li>
+        <li>Sabtu: 07.00 - 12.00</li>
+        <li>Minggu: Libur</li>
+       </ul>
+      </div>
+      <div>
+       <h3 class="text-lg font-serif font-bold mb-6">Hubungi via WhatsApp</h3>
+       <div class="bg-white rounded-xl p-5 inline-block shadow-lg mb-4"><img src="https://iili.io/fASTzt1.md.jpg" alt="WhatsApp QR Code" class="w-40 h-40 object-contain" onerror="this.src=''; this.alt='QR Code tidak tersedia'; this.parentElement.innerHTML='<div class=\'w-40 h-40 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center\'><svg class=\'w-20 h-20 text-white\' fill=\'currentColor\' viewBox=\'0 0 24 24\'><path d=\'M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z\'/></svg></div>';">
+        <p class="text-center text-gray-600 text-xs mt-3 font-medium">Scan untuk chat</p>
+       </div><a id="whatsapp-link" href="https://wa.me/6285729772802" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-full bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-lg font-semibold transition-all shadow-md text-sm">
+        <svg class="w-5 h-5 mr-2" fill="currentColor" viewbox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+        </svg> Chat WhatsApp </a>
+      </div>
+     </div>
+     <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400 text-sm">
+      <p>© 2026 MA Miftahul Ma'rifat Banjaragung. All rights reserved.</p>
+     </div>
+    </div>
+   </footer>
+  </div>
+  <script>
+        const defaultConfig = {
+            school_name: "MA Miftahul Ma'rifat",
+            school_year: "2026/2027",
+            principal_name: "M. Aiwan Handoko, S.Sos",
+            phone_number: "085729772802",
+            email_address: "mamiftahulmarifat@gmail.com",
+            registration_url: "https://forms.gle/Ri6s3rqtgNjS6CP4A",
+            background_color: "#fafaf9",
+            primary_color: "#1e293b",
+            surface_color: "#ffffff",
+            text_color: "#111827",
+            accent_color: "#475569"
+        };
+
+        let currentPage = 'beranda';
+
+        // Initialize SDK
+        async function initializeSdk() {
+            if (window.elementSdk) {
+                await window.elementSdk.init({
+                    defaultConfig,
+                    onConfigChange: async (config) => {
+                        const schoolName = config.school_name || defaultConfig.school_name;
+                        const schoolYear = config.school_year || defaultConfig.school_year;
+                        const principalName = config.principal_name || defaultConfig.principal_name;
+                        const phoneNumber = config.phone_number || defaultConfig.phone_number;
+                        const emailAddress = config.email_address || defaultConfig.email_address;
+                        const registrationUrl = config.registration_url || defaultConfig.registration_url;
+                        const backgroundColor = config.background_color || defaultConfig.background_color;
+                        const surfaceColor = config.surface_color || defaultConfig.surface_color;
+
+                        // Update text content
+                        document.getElementById('header-school-name').textContent = schoolName;
+                        document.getElementById('header-school-year').textContent = `PPDB ${schoolYear}`;
+                        document.getElementById('hero-school-year').textContent = `Tahun Ajaran ${schoolYear}`;
+                        document.getElementById('principal-name-display').textContent = principalName;
+                        document.getElementById('profile-school-name').textContent = schoolName;
+                        document.getElementById('profile-phone').textContent = phoneNumber;
+                        document.getElementById('profile-email').textContent = emailAddress;
+                        document.getElementById('profile-principal').textContent = principalName;
+                        document.getElementById('footer-phone').innerHTML = `<span class="mr-2">📞</span><span>${phoneNumber}</span>`;
+                        document.getElementById('footer-email').innerHTML = `<span class="mr-2">✉️</span><span>${emailAddress}</span>`;
+                        
+                        // Update registration URLs
+                        document.getElementById('daftar-btn-hero').href = registrationUrl;
+                        document.getElementById('daftar-btn-form').href = registrationUrl;
+
+                        // Update colors
+                        document.getElementById('app').style.backgroundColor = backgroundColor;
+                        
+                        const cards = document.querySelectorAll('.elegant-card');
+                        cards.forEach(card => {
+                            if (card.classList.contains('bg-white')) {
+                                card.style.backgroundColor = surfaceColor;
+                            }
+                        });
+                    },
+                    mapToCapabilities: (config) => ({
+                        recolorables: [
+                            {
+                                get: () => config.background_color || defaultConfig.background_color,
+                                set: (value) => {
+                                    config.background_color = value;
+                                    window.elementSdk.setConfig({ background_color: value });
+                                }
+                            },
+                            {
+                                get: () => config.surface_color || defaultConfig.surface_color,
+                                set: (value) => {
+                                    config.surface_color = value;
+                                    window.elementSdk.setConfig({ surface_color: value });
+                                }
+                            },
+                            {
+                                get: () => config.text_color || defaultConfig.text_color,
+                                set: (value) => {
+                                    config.text_color = value;
+                                    window.elementSdk.setConfig({ text_color: value });
+                                }
+                            },
+                            {
+                                get: () => config.primary_color || defaultConfig.primary_color,
+                                set: (value) => {
+                                    config.primary_color = value;
+                                    window.elementSdk.setConfig({ primary_color: value });
+                                }
+                            },
+                            {
+                                get: () => config.accent_color || defaultConfig.accent_color,
+                                set: (value) => {
+                                    config.accent_color = value;
+                                    window.elementSdk.setConfig({ accent_color: value });
+                                }
+                            }
+                        ],
+                        borderables: [],
+                        fontEditable: undefined,
+                        fontSizeable: undefined
+                    }),
+                    mapToEditPanelValues: (config) => new Map([
+                        ["school_name", config.school_name || defaultConfig.school_name],
+                        ["school_year", config.school_year || defaultConfig.school_year],
+                        ["principal_name", config.principal_name || defaultConfig.principal_name],
+                        ["phone_number", config.phone_number || defaultConfig.phone_number],
+                        ["email_address", config.email_address || defaultConfig.email_address],
+                        ["registration_url", config.registration_url || defaultConfig.registration_url]
+                    ])
+                });
+            }
+        }
+
+        // Navigation
+        function showPage(pageName) {
+            const pages = document.querySelectorAll('.page-content');
+            pages.forEach(page => page.classList.add('hidden'));
+            
+            const targetPage = document.getElementById(`page-${pageName}`);
+            if (targetPage) {
+                targetPage.classList.remove('hidden');
+            }
+            
+            const navBtns = document.querySelectorAll('.nav-btn');
+            navBtns.forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.dataset.page === pageName) {
+                    btn.classList.add('active');
+                }
+            });
+            
+            currentPage = pageName;
+            
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (mobileMenu) {
+                mobileMenu.classList.add('hidden');
+            }
+        }
+
+        // Event Listeners
+        document.addEventListener('DOMContentLoaded', () => {
+            initializeSdk();
+
+            document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+                const mobileMenu = document.getElementById('mobile-menu');
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            document.querySelectorAll('.nav-btn, .mobile-nav-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    showPage(btn.dataset.page);
+                });
+            });
+        });
+    </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ab1a56565bdce7a',t:'MTc2NTI1MzM1Ni4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
